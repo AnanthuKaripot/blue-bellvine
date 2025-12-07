@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Bellvine | Elegance Born of Myth</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bellvine-blue': '#1a3ea1',
+                        'bellvine-light': '#f8f9fa',
+                        'bellvine-gold': '#c5a059',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1.5s ease-out',
+                        'fade-in-up': 'fadeInUp 1s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #1a3ea1;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #153285;
+        }
+
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 bg-white smooth-scroll antialiased overflow-x-hidden pt-20">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur-sm shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <img class="h-12 w-auto" src="blue_bellvine_logo.svg" alt="Blue Bellvine">
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about"
+                        class="text-sm uppercase tracking-widest text-gray-600 hover:text-bellvine-blue transition-colors">Our
+                        Story</a>
+                    <a href="#products"
+                        class="text-sm uppercase tracking-widest text-gray-600 hover:text-bellvine-blue transition-colors">Collection</a>
+                    <a href="#experience"
+                        class="text-sm uppercase tracking-widest text-gray-600 hover:text-bellvine-blue transition-colors">Experience</a>
+                    <a href="#contact"
+                        class="text-sm uppercase tracking-widest text-gray-600 hover:text-bellvine-blue transition-colors">Contact</a>
+                    <a href="#products"
+                        class="bg-bellvine-blue text-white px-6 py-2 rounded-full text-sm font-medium hover:bg-blue-800 transition-colors shadow-lg shadow-blue-900/20">Shop
+                        Now</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-gray-500 hover:text-bellvine-blue focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[calc(100vh-80px)] flex items-center justify-center overflow-hidden">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 z-0 opacity-20 pointer-events-none p-4">
+            <img src="frame_transparent.png" class="w-full h-full object-contain object-center"
+                alt="Background Pattern">
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto animate-fade-in-up">
+            <p class="text-bellvine-blue text-sm md:text-base uppercase tracking-[0.3em] mb-4 font-semibold">The Essence
+                of Myth</p>
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl text-gray-900 mb-6 leading-tight">
+                Blue <span class="text-bellvine-blue">Bellvine</span>
+            </h1>
+            <div class="w-24 h-1 bg-gradient-to-r from-transparent via-bellvine-blue to-transparent mx-auto mb-8"></div>
+            <p class="font-serif text-xl md:text-2xl text-gray-600 italic mb-10">
+                “Elegance Born of Myth, Crafted for the Exceptional.”
+            </p>
+            <a href="#products"
+                class="inline-block border border-bellvine-blue text-bellvine-blue px-10 py-3 text-sm uppercase tracking-widest hover:bg-bellvine-blue hover:text-white transition-all duration-300">
+                Discover the Collection
+            </a>
+        </div>
+    </header>
+
+    <!-- About Section: The Legend -->
+    <section id="about" class="py-24 bg-bellvine-light relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <!-- Text Content -->
+                <div class="order-2 md:order-1 animate-fade-in">
+                    <h2 class="font-serif text-4xl text-gray-900 mb-8"><span class="text-bellvine-blue">The
+                            Legend</span> of Blue Bellvine</h2>
+                    <div class="prose prose-lg text-gray-600 font-light leading-relaxed space-y-6">
+                        <p>
+                            In a hidden valley where dawn met dusk in a shimmering dance, there grew a secret vine known
+                            only to the ancient wind spirits — the <strong class="text-bellvine-blue">Blue
+                                Bellvine</strong>.
+                        </p>
+                        <p>
+                            Its blossoms glowed with a soft celestial light, said to bloom only under the rarest moonlit
+                            rain. Travelers who wandered close to the valley spoke of an enchanting aroma carried
+                            through the air — a scent so graceful, it stirred forgotten dreams and awakened silent
+                            desires.
+                        </p>
+                        <p>
+                            For centuries, alchemists sought the essence of this mythical flower, believing it held the
+                            power to capture emotion itself. Legends whispered that a single drop could freeze a moment
+                            in time… or ignite a memory that lasts forever.
+                        </p>
+                        <p class="font-serif text-xl text-gray-800 italic border-l-4 border-bellvine-blue pl-4 py-2">
+                            A scent crafted not just to be worn… but to be experienced.
+                        </p>
+                    </div>
+                </div>
+                <!-- Visual/Image Area -->
+                <div class="order-1 md:order-2 relative z-10">
+                    <div class="aspect-[3/4] rounded-lg overflow-hidden shadow-2xl relative bg-white">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <img src="spray_bottle.png" alt="Blue Bellvine Bottle"
+                                class="w-full h-full object-contain p-8 transform hover:scale-105 transition-transform duration-700">
+                        </div>
+                    </div>
+                    <!-- Decorative Box -->
+                    <div class="absolute -bottom-6 -left-6 w-32 h-32 border-2 border-bellvine-blue z-0 opacity-30">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="font-serif text-4xl text-gray-900 mb-4">Our Collection</h2>
+                <div class="w-16 h-0.5 bg-bellvine-blue mx-auto"></div>
+                <p class="mt-4 text-gray-500 font-light">Four distinct expressions of the myth.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product 1: Glory -->
+                <div class="group relative">
+                    <div
+                        class="aspect-[4/5] bg-gray-50 rounded-lg overflow-hidden mb-6 relative hover:shadow-xl transition-shadow duration-300 flex items-center justify-center p-8">
+                        <img src="logo_transparent.svg" alt="Glory Perfume"
+                            class="w-3/4 h-3/4 object-contain group-hover:scale-110 transition-transform duration-500 opacity-80">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300">
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="font-serif text-2xl text-gray-900 mb-1">Glory</h3>
+                        <p class="text-xs uppercase tracking-widest text-gray-500 mb-3">Eau de Parfum</p>
+                        <p class="text-bellvine-blue font-semibold mb-4">$125.00</p>
+                        <button
+                            class="w-full border border-gray-300 text-gray-800 py-2 text-sm uppercase tracking-wider hover:bg-bellvine-blue hover:text-white hover:border-bellvine-blue transition-all">Add
+                            to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2: Mighty -->
+                <div class="group relative">
+                    <div
+                        class="aspect-[4/5] bg-gray-50 rounded-lg overflow-hidden mb-6 relative hover:shadow-xl transition-shadow duration-300 flex items-center justify-center p-8">
+                        <img src="logo_transparent.svg" alt="Mighty Perfume"
+                            class="w-3/4 h-3/4 object-contain group-hover:scale-110 transition-transform duration-500 opacity-80">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300">
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="font-serif text-2xl text-gray-900 mb-1">Mighty</h3>
+                        <p class="text-xs uppercase tracking-widest text-gray-500 mb-3">Intense Extract</p>
+                        <p class="text-bellvine-blue font-semibold mb-4">$145.00</p>
+                        <button
+                            class="w-full border border-gray-300 text-gray-800 py-2 text-sm uppercase tracking-wider hover:bg-bellvine-blue hover:text-white hover:border-bellvine-blue transition-all">Add
+                            to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3: Glory 2 -->
+                <div class="group relative">
+                    <div
+                        class="aspect-[4/5] bg-gray-50 rounded-lg overflow-hidden mb-6 relative hover:shadow-xl transition-shadow duration-300 flex items-center justify-center p-8">
+                        <img src="logo_transparent.svg" alt="Glory 2 Perfume"
+                            class="w-3/4 h-3/4 object-contain group-hover:scale-110 transition-transform duration-500 opacity-80">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300">
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="font-serif text-2xl text-gray-900 mb-1">Glory II</h3>
+                        <p class="text-xs uppercase tracking-widest text-gray-500 mb-3">Limited Edition</p>
+                        <p class="text-bellvine-blue font-semibold mb-4">$185.00</p>
+                        <button
+                            class="w-full border border-gray-300 text-gray-800 py-2 text-sm uppercase tracking-wider hover:bg-bellvine-blue hover:text-white hover:border-bellvine-blue transition-all">Add
+                            to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4: Glory 3 -->
+                <div class="group relative">
+                    <div
+                        class="aspect-[4/5] bg-gray-50 rounded-lg overflow-hidden mb-6 relative hover:shadow-xl transition-shadow duration-300 flex items-center justify-center p-8">
+                        <img src="logo_transparent.svg" alt="Glory 3 Perfume"
+                            class="w-3/4 h-3/4 object-contain group-hover:scale-110 transition-transform duration-500 opacity-80">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300">
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="font-serif text-2xl text-gray-900 mb-1">Glory III</h3>
+                        <p class="text-xs uppercase tracking-widest text-gray-500 mb-3">Pure Parfum</p>
+                        <p class="text-bellvine-blue font-semibold mb-4">$210.00</p>
+                        <button
+                            class="w-full border border-gray-300 text-gray-800 py-2 text-sm uppercase tracking-wider hover:bg-bellvine-blue hover:text-white hover:border-bellvine-blue transition-all">Add
+                            to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto px-4 text-center relative z-10 mt-20">
+                <h2 class="font-serif text-3xl md:text-4xl mb-12">The Olfactory Journey</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div
+                        class="p-6 border border-white/20 rounded-lg backdrop-blur-sm hover:bg-white/5 transition-colors">
+                        <div
+                            class="h-12 w-12 mx-auto mb-4 border rounded-full flex items-center justify-center text-xl">
+                            ✨
+                        </div>
+                        <h3 class="font-serif text-xl mb-2">Top Notes</h3>
+                        <p class="text-sm text-blue-100 font-light">Bergamot, Crystal Rain, White Tea</p>
+                    </div>
+                    <div
+                        class="p-6 border border-white/20 rounded-lg backdrop-blur-sm hover:bg-white/5 transition-colors">
+                        <div
+                            class="h-12 w-12 mx-auto mb-4 border rounded-full flex items-center justify-center text-xl">
+                            🌸
+                        </div>
+                        <h3 class="font-serif text-xl mb-2">Heart Notes</h3>
+                        <p class="text-sm text-blue-100 font-light">Blue Bellvine, Night Jasmine, Iris</p>
+                    </div>
+                    <div
+                        class="p-6 border border-white/20 rounded-lg backdrop-blur-sm hover:bg-white/5 transition-colors">
+                        <div
+                            class="h-12 w-12 mx-auto mb-4 border rounded-full flex items-center justify-center text-xl">
+                            🪵
+                        </div>
+                        <h3 class="font-serif text-xl mb-2">Base Notes</h3>
+                        <p class="text-sm text-blue-100 font-light">Cashmere Wood, White Amber, Musk</p>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Testimonial / Press Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4 text-center">
+            <svg class="w-10 h-10 text-bellvine-blue mx-auto mb-6 opacity-50" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                    d="M14.017 21L14.017 18C14.017 16.8954 13.1216 16 12.017 16H11.983C10.8784 16 9.98299 16.8954 9.98299 18L9.98299 21H7.98299C6.87842 21 5.98299 20.1046 5.98299 19V6H4.98299C4.43071 6 3.98299 5.55228 3.98299 5L3.98299 4C3.98299 2.89543 4.87842 2 5.98299 2H18.017C19.1216 2 20.017 2.89543 20.017 4L20.017 5C20.017 5.55228 19.5693 6 19.017 6H18.017V19C18.017 20.1046 17.1216 21 16.017 21H14.017ZM11.983 14H12.017C13.1216 14 14.017 13.1046 14.017 12L14.017 8H9.98299L9.98299 12C9.98299 13.1046 10.8784 14 11.983 14Z">
+                </path>
+            </svg>
+            <blockquote class="font-serif text-2xl md:text-3xl text-gray-800 leading-relaxed mb-6">
+                "A fragrance that doesn't just linger on the skin, but haunts the memory with an exquisite,
+                ethereal
+                beauty."
+            </blockquote>
+            <cite class="not-italic text-xs uppercase tracking-widest text-gray-500 block">— Vogue
+                Parfumerie</cite>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <!-- Branding -->
+                <div class="col-span-1 md:col-span-2">
+                    <img src="logo_transparent.svg" alt="Blue Bellvine" class="h-16 w-auto mb-6 brightness-0 invert">
+                    <p class="text-gray-400 font-light max-w-sm mb-6">
+                        In a hidden valley where dawn met dusk... the legend continues with you.
+                    </p>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">Instagram</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">Facebook</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">Twitter</a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="text-sm uppercase tracking-widest text-bellvine-blue mb-6 font-semibold">Explore
+                    </h4>
+                    <ul class="space-y-4 font-light text-gray-400">
+                        <li><a href="#about" class="hover:text-white transition-colors">The Legend</a></li>
+                        <li><a href="#products" class="hover:text-white transition-colors">Collection</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Stores</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Press</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-sm uppercase tracking-widest text-bellvine-blue mb-6 font-semibold">Contact
+                    </h4>
+                    <ul class="space-y-4 font-light text-gray-400">
+                        <li>concierge@bluebellvine.com</li>
+                        <li>+1 (888) 123-4567</li>
+                        <li>123 Valley Road<br>Mythic City, MC 90210</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 uppercase tracking-wider">
+                <p>&copy; 2024 Blue Bellvine. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white">Privacy</a>
+                    <a href="#" class="hover:text-white">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
